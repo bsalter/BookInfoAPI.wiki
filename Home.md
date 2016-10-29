@@ -32,6 +32,7 @@ Sample Response:
 ```
 
 POST /reaction
+
 Add a reaction to a book
 
 ```
