@@ -1,0 +1,49 @@
+GET /book
+
+Parameters:
+title (required)
+chapter (optional)
+
+Returns all responses for a book, filtered by chapter if chapter is provided.
+
+Sample Response:
+{
+  "title": "testing",
+  "_id": "5814c9eb3b4ae01160067ca6",
+  "reactions": [
+    {
+      "user": "john",
+      "reaction": "sad",
+      "timestamp": "4:01",
+      "chapter": 5
+    },
+    {
+      "user": "lilly",
+      "reaction": "happy",
+      "timestamp": "4:02",
+      "chapter": 5
+    }
+  ]
+}
+
+POST /reaction
+Add a reaction to a book
+
+Sample Request:
+{ "book": 
+  { "title": "testing", 
+    "reaction": "happy", 
+    "timestamp": "4:02", 
+    "user": "lilly", 
+    "chapter": 5 
+   } 
+}
+
+Sample Response:
+{
+  "title": "testing",
+  "reaction": "happy",
+  "timestamp": "4:02",
+  "user": "lilly",
+  "chapter": 5
+}
