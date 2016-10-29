@@ -31,6 +31,7 @@ Sample Response:
 POST /reaction
 Add a reaction to a book
 
+```
 Sample Request:
 { "book": 
   { "title": "testing", 
@@ -49,3 +50,4 @@ Sample Response:
   "user": "lilly",
   "chapter": 5
 }
+```
