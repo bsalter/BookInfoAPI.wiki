@@ -7,6 +7,7 @@ chapter (optional)
 Returns all responses for a book, filtered by chapter if chapter is provided.
 
 Sample Response:
+```
 {
   "title": "testing",
   "_id": "5814c9eb3b4ae01160067ca6",
@@ -25,6 +26,7 @@ Sample Response:
     }
   ]
 }
+```
 
 POST /reaction
 Add a reaction to a book
