@@ -3,8 +3,8 @@ https://bemyapp.herokuapp.com
 GET /book
 
 Parameters:
-title (required)
-chapter (optional)
+* title (required)
+* chapter (optional)
 
 
 Returns all responses for a book, filtered by chapter if chapter is provided.
