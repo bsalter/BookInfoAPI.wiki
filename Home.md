@@ -3,9 +3,7 @@ https://bemyapp.herokuapp.com
 GET /book
 
 Parameters:
-
 title (required)
-
 chapter (optional)
 
 
