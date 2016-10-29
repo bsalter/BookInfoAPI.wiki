@@ -7,7 +7,7 @@ Parameters:
 * chapter (optional)
 
 
-Returns all responses for a book, filtered by chapter if chapter is provided.
+Returns all responses for a book, filtered by chapter if chapter is provided. Note that the timestamp is absolute for the book, not relative to the chapter.
 
 Sample Response:
 ```
