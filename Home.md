@@ -92,7 +92,7 @@ Sample Response:
     ]
   }
 ]
-'''
+```
 
 POST /reaction
 
