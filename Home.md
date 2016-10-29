@@ -13,6 +13,7 @@ Sample Response:
 ```
 {
   "title": "testing",
+  "author": "tester",
   "_id": "5814c9eb3b4ae01160067ca6",
   "reactions": [
     {
@@ -39,6 +40,7 @@ Sample Request:
 ```
 { "book": 
   { "title": "testing", 
+    "author": "tester",
     "reaction": "happy", 
     "timestamp": "4:02", 
     "user": "lilly", 
@@ -51,6 +53,7 @@ Sample Response:
 ```
 {
   "title": "testing",
+  "author": "tester",
   "reaction": "happy",
   "timestamp": "4:02",
   "user": "lilly",
