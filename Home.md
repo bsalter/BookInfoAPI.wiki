@@ -34,7 +34,7 @@ Sample Response:
 
 POST /reaction
 
-Add a reaction to a book
+Add a reaction to a book. Also adds a record for the book if one did not previously exist.
 
 Sample Request:
 ```
